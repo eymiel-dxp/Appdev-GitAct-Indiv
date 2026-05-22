@@ -2,3 +2,8 @@ This is my first Git activity.
 This is a modification to the Git Activity txt.
 This modification is executed solely using the Terminal.
 Modification ends.
+
+This is a modification to the Git Activity txt, the second update.
+The first modification was pushed to GitHub, allowing the first update to be reflected live.
+This modification is executed on the browser.
+Modification ends.
